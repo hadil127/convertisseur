@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Convertisseur d'unités et de devises simple et rapide.">
+  <title>Convertly | Convertisseur</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <main class="app">
+    <header class="topbar">
+      <a class="brand" href="#">convert<span>ly</span><i>.</i></a>
+      <span class="tag">CONVERTISSEUR INTELLIGENT</span>
+    </header>
+
+    <section class="intro">
+      <p class="eyebrow">SIMPLE · RAPIDE · PRÉCIS</p>
+      <h1>Convertissez en<br><span>toute simplicité.</span></h1>
+      <p>Choisissez une catégorie, entrez une valeur et obtenez votre résultat instantanément.</p>
+    </section>
+
+    <section class="converter-card">
+      <div class="category-tabs" role="tablist" aria-label="Catégories de conversion">
+        <button class="tab active" type="button" data-category="length">↔ Longueur</button>
+        <button class="tab" type="button" data-category="mass">⚖ Masse</button>
+        <button class="tab" type="button" data-category="temperature">℃ Température</button>
+        <button class="tab" type="button" data-category="currency">¤ Devises</button>
+      </div>
+
+      <div class="converter-content">
+        <label class="field-label" for="amount">Valeur à convertir</label>
+        <input id="amount" class="amount-input" type="number" inputmode="decimal" step="any" placeholder="Entrez une valeur">
+
+        <div class="unit-row">
+          <div class="unit-field">
+            <label class="field-label" for="from-unit">De</label>
+            <select id="from-unit"></select>
+          </div>
+          <button id="swap" class="swap-button" type="button" aria-label="Inverser les unités" title="Inverser les unités">⇄</button>
+          <div class="unit-field">
+            <label class="field-label" for="to-unit">Vers</label>
+            <select id="to-unit"></select>
+          </div>
+        </div>
+
+        <div class="result-box" aria-live="polite">
+          <div><span class="result-label">RÉSULTAT</span><span id="result-unit" class="result-unit"></span></div>
+          <strong id="result">—</strong>
+          <p id="result-hint">Le résultat apparaîtra ici.</p>
+        </div>
+        <p id="error-message" class="error" role="alert"></p>
+      </div>
+      <div class="card-footer"><span>✦</span> Conversion calculée directement dans votre navigateur</div>
+    </section>
+
+    <section class="info-row">
+      <div><span class="info-icon">01</span><p><strong>Choisissez</strong><br>une catégorie</p></div>
+      <div><span class="info-icon">02</span><p><strong>Renseignez</strong><br>la valeur et les unités</p></div>
+      <div><span class="info-icon">03</span><p><strong>Obtenez</strong><br>votre conversion</p></div>
+    </section>
+    <footer>© <span id="year"></span> Convertly · Projet scolaire de programmation web</footer>
+  </main>
+</body>
+</html>
